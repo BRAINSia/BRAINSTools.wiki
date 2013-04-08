@@ -1,0 +1,1 @@
+Page for people outside the SINAPSE group to make bug requests.
