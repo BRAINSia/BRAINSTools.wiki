@@ -7,51 +7,51 @@ Main Page:  http://www.nitrc.org/projects/brains/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brains:MainPage 
 
 BRAINSConstellationDetector
-Main Page:  http://www.nitrc.org/projects/brainscdetector/ 
+Main Page:  http://www.nitrc.org/projects/brainscdetector/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainscdetector:MainPage 
  
 BRAINSCortex
-Main Page:  http://www.nitrc.org/projects/brainscortex/ 
+Main Page:  http://www.nitrc.org/projects/brainscortex/ <br>
 Wiki:  None 
 
 BRAINSCut 
-Main Page:  http://www.nitrc.org/projects/brainscut/
+Main Page:  http://www.nitrc.org/projects/brainscut/<br>
 Wiki:  None
 
 BRAINSDemonWarp  
-Main Page:  http://www.nitrc.org/projects/brainsdemonwarp/
+Main Page:  http://www.nitrc.org/projects/brainsdemonwarp/<br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainsdemonwarp:MainPage
 
 BRAINSFit  
-Main Page:  http://www.nitrc.org/projects/multimodereg/
+Main Page:  http://www.nitrc.org/projects/multimodereg/<br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/multimodereg:MainPage 
 
 BRAINSImageEval 
-Main Page:  http://www.nitrc.org/projects/brainsimageeval/
+Main Page:  http://www.nitrc.org/projects/brainsimageeval/<br>
 Wiki:  None
 
 BRAINSMush  
-Main Page:  http://www.nitrc.org/projects/brainsmush/
+Main Page:  http://www.nitrc.org/projects/brainsmush/<br>
 Wiki:  None
 
 BRAINSROIAuto  
-Main Page:  http://www.nitrc.org/projects/brainsroiauto/ 
+Main Page:  http://www.nitrc.org/projects/brainsroiauto/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainsroiauto:MainPage 
 
 BRAINSTestData  
-Main Page:  http://www.nitrc.org/projects/brainstestdata/
+Main Page:  http://www.nitrc.org/projects/brainstestdata/<br>
 Wiki:  None
 
 BRAINSTracer  
-Main Page:  http://www.nitrc.org/projects/brainstracer/ 
+Main Page:  http://www.nitrc.org/projects/brainstracer/ <br>
 Wiki:  None
 
 GTRACT 
-Main Page:  http://www.nitrc.org/projects/vmagnotta/
+Main Page:  http://www.nitrc.org/projects/vmagnotta/<br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/vmagnotta:MainPage 
 
 Spharm-PDM 
-Main Page: http://www.nitrc.org/projects/spharm-pdm/ 
+Main Page: http://www.nitrc.org/projects/spharm-pdm/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/spharm-pdm:MainPage 
 
  
