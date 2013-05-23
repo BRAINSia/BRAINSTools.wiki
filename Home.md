@@ -3,7 +3,7 @@ Welcome to the BRAINSTools wiki!
 Although we have moved production from GitHub to https://github.com/BRAINSia/BRAINSTools, below are links to the GitHub wiki for each of the following tools.  
 
 BRAINS
-Main Page:  http://www.nitrc.org/projects/brains/ `br`
+Main Page:  http://www.nitrc.org/projects/brains/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brains:MainPage 
 
 BRAINSConstellationDetector
