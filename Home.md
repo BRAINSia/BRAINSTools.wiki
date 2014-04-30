@@ -1,62 +1,62 @@
-Welcome to the BRAINSTools wiki!
+# Welcome to the BRAINSTools wiki!
 
 Although we have moved production from GitHub to https://github.com/BRAINSia/BRAINSTools, below are links to the GitHub wiki for each of the following tools.  
 
-BRAINS
+## BRAINS
 Main Page:  http://www.nitrc.org/projects/brains/ <br>
-Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brains:MainPage 
+Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brains:MainPage <br>
 Confluence: https://icts.uiowa.edu/confluence/display/BRAINSPUBLIC/BRAINSTools+Software 
 
-BRAINSConstellationDetector
+## BRAINSConstellationDetector
 Main Page:  http://www.nitrc.org/projects/brainscdetector/ <br>
-Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainscdetector:MainPage 
+Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainscdetector:MainPage <br>
 Confluence:  https://icts.uiowa.edu/confluence/display/PUBLICPINC/Training+BRAINSConstellationDetector+Using+a+New+Set+of+Landmarks+and+the+Statistic+results
  
-BRAINSCortex
+## BRAINSCortex
 Main Page:  http://www.nitrc.org/projects/brainscortex/ <br>
 Wiki:  None 
 
 BRAINSCut 
 Main Page:  http://www.nitrc.org/projects/brainscut/<br>
-Wiki:  None
+Wiki:  None <br>
 Confluence: https://icts.uiowa.edu/confluence/display/TimeTrackerLogs/BRAINSCut+Development
 
-BRAINSDemonWarp  
+## BRAINSDemonWarp  
 Main Page:  http://www.nitrc.org/projects/brainsdemonwarp/<br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainsdemonwarp:MainPage
 
 BRAINSFit  
 Main Page:  http://www.nitrc.org/projects/multimodereg/<br>
-Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/multimodereg:MainPage 
+Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/multimodereg:MainPage <br>
 Confluence: https://icts.uiowa.edu/confluence/display/TimeTrackerLogs/BRAINSFit+for+BRAINSCut
 
-BRAINSImageEval 
+## BRAINSImageEval 
 Main Page:  http://www.nitrc.org/projects/brainsimageeval/<br>
-Wiki:  None
+Wiki:  None <br>
 Confluence: https://icts.uiowa.edu/confluence/display/PINC/BRAINSImageEval
 
-BRAINSMush  
+## BRAINSMush  
 Main Page:  http://www.nitrc.org/projects/brainsmush/<br>
 Wiki:  None
 
-BRAINSROIAuto  
+## BRAINSROIAuto  
 Main Page:  http://www.nitrc.org/projects/brainsroiauto/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainsroiauto:MainPage 
 
-BRAINSTestData  
+## BRAINSTestData  
 Main Page:  http://www.nitrc.org/projects/brainstestdata/<br>
 Wiki:  None
 
-BRAINSTracer  
+## BRAINSTracer  
 Main Page:  http://www.nitrc.org/projects/brainstracer/ <br>
-Wiki:  None
+Wiki:  None <br>
 Confluence: https://icts.uiowa.edu/confluence/display/PINC/BRAINSTracer+--+a+new+cross-platform+brain+anatomy+tracer
 
-GTRACT 
+## GTRACT 
 Main Page:  http://www.nitrc.org/projects/vmagnotta/<br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/vmagnotta:MainPage 
 
-Spharm-PDM 
+## Spharm-PDM 
 Main Page: http://www.nitrc.org/projects/spharm-pdm/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/spharm-pdm:MainPage 
 
