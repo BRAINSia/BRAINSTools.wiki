@@ -1,6 +1,6 @@
 # Welcome to the BRAINSTools wiki!
 
-Although we have moved production from GitHub to https://github.com/BRAINSia/BRAINSTools, below are links to the GitHub wiki for each of the following tools.  
+Although we have moved source code management and issues tracking from Nitrc to [GitHub: BRAINSia/BRAINSTools](https://github.com/BRAINSia/BRAINSTools) , below are links to the wiki for each tools:
 
 ## BRAINS
 Main Page:  http://www.nitrc.org/projects/brains/ <br>
