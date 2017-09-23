@@ -40,3 +40,6 @@ A- I removed the created EMSP.fcsv file
 B- I re-ran the 1_forceReportFailure.sh script on the previously created "EMSP.nrrd" file!
 C- Now, new EMSP.nrrd/ EMSP.fcsv files are created with good qualities.
 D- I ran all steps of the stage 3 on the above EMSP.nrrd/ EMSP.fcsv files.
+
+Beta-Source code scripts that may be useful can be found at https://github.com/BRAINSia/BRAINSTools/tree/master/BRAINSConstellationDetector/docs
+ 
