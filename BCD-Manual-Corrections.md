@@ -13,9 +13,8 @@ HINTS OF WHERE TO LOOK
 ==============================
 JIRA
 ----
-https://www.icts.uiowa.edu/jira/browse/PREDICTIMG-3181
-https://www.icts.uiowa.edu/jira/browse/PREDICTIMG-3811
-
+https://apps.icts.uiowa.edu/jira/browse/PREDICTIMG-3181
+https://apps.icts.uiowa.edu/jira/browse/PREDICTIMG-3811
 
 1)
 Create an input list from the "denoised" images:
