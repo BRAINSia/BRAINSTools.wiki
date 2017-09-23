@@ -11,6 +11,7 @@ Confluence: https://icts.uiowa.edu/confluence/display/BRAINSPUBLIC/BRAINSTools+S
 Main Page:  http://www.nitrc.org/projects/brainscdetector/ <br>
 Wiki:  http://www.nitrc.org/plugins/mwiki/index.php/brainscdetector:MainPage <br>
 Confluence:  https://icts.uiowa.edu/confluence/display/PUBLICPINC/Training+BRAINSConstellationDetector+Using+a+New+Set+of+Landmarks+and+the+Statistic+results
+Additional Documentation: [User Manual](https://github.com/BRAINSia/BRAINSTools/wiki/BCD-Manual-Corrections)
  
 ## BRAINSCortex
 Main Page:  http://www.nitrc.org/projects/brainscortex/ <br>
