@@ -27,8 +27,8 @@ I ran the "1_forceReportFailure.sh" file, so BCD creates EMSP.nrrd/ EMSP.fcsv fi
 3)
 For those cases that BCD could estimate a good MSP image:
 A- I Loaded EMSP.nrrd, EMSP.fcsv files by Slicer and define eyes.
-C- Renamed the EMSP.nrrd to "${SUBJECT}_maneyes_denoised.nrrd".
-D- Created the following file adjacent to the nrrd file to indicates that denoising should be skipped:
+B- Renamed the EMSP.nrrd to "${SUBJECT}_maneyes_denoised.nrrd".
+C- Created the following file adjacent to the nrrd file to indicates that denoising should be skipped:
 touch ${SUBJECT}_maneyes_denoised.nrrd_noDenoise
 
 4)
