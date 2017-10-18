@@ -67,6 +67,8 @@ LE[0] = 70.7141, RE[0] = 28.8422
 ### Dataset 5:
 
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND653_60137217/LandmarkInitialize/BCD/EMSP.nrrd
+
+**Error:**
 itk::ExceptionObject (0xeb22ce0)
 Location: "unknown" 
 File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
@@ -74,13 +76,23 @@ Line: 1475
 Description: itk::ERROR: Eyes are out of range in MSP aligned space.
 Normally in left-right direction, 15<LE< 45 and -45<RE<-15
 LE[0] = -49.6782, RE[0] = -84.1718
+
+### Dataset 6:
+
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND59_64226616/LandmarkInitialize/BCD/EMSP.nrrd
+
+**Error:**
 itk::ExceptionObject (0xbbdbf10)
 Location: "unknown" 
 File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
 Line: 1475
 Description: itk::ERROR: Eyes are normally lower than AC point in Superior-Inferior direction in MSP aligned space.
+
+### Dataset 7:
+
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND522_63795816/LandmarkInitialize/BCD/EMSP.nrrd
+
+**Error:**
 itk::ExceptionObject (0xe8f51c0)
 Location: "unknown" 
 File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
@@ -89,8 +101,11 @@ Description: itk::ERROR: Eyes are out of range in MSP aligned space.
 Normally in left-right direction, 15<LE< 45 and -45<RE<-15
 LE[0] = 72.6839, RE[0] = 22.8478
 
+### Dataset 8:
+
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND654_64945216/LandmarkInitialize/BCD
 
+**Error:**
 itk::ExceptionObject (0xc5b6460)
 Location: "unknown" 
 File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
