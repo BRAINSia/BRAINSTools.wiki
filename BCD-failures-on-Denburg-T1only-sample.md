@@ -23,9 +23,8 @@ Estimation of landmarks will not be reliable.
 **BCD Command:**
 /Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND232_63033016/N4BFC/mapflow/_N4BFC0/ND232_63033016_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
-**Dataset 2:**
+### Dataset 2:
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND138_63824416/LandmarkInitialize/BCD
-
 **Error:**
 itk::ExceptionObject (0xc68f880)
 Location: "unknown" 
@@ -33,19 +32,21 @@ File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstell
 Line: 793
 Description: itk::ERROR: Too large MSP estimation error! reflective correlation metric is: -0.260924
 Estimation of landmarks will not be reliable.
-
 **BCD Command:**
 /Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND138_63824416/N4BFC/mapflow/_N4BFC0/ND138_63824416_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
-
+### Dataset 3:
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND615_65020316/LandmarkInitialize/BCD
+**Error:**
 itk::ExceptionObject (0xb31bcd0)
 Location: "unknown" 
 File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
 Line: 793
 Description: itk::ERROR: Too large MSP estimation error! reflective correlation metric is: -0.31918
 Estimation of landmarks will not be reliable.
+**BCD Command:**
 /Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND615_65020316/N4BFC/mapflow/_N4BFC0/ND615_65020316_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
+
 
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND624_64527116/LandmarkInitialize/BCD/EMSP.nrrd
 itk::ExceptionObject (0xbe5f0f0)
