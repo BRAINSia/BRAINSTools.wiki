@@ -64,6 +64,9 @@ Description: itk::ERROR: Eyes are out of range in MSP aligned space.
 Normally in left-right direction, 15<LE< 45 and -45<RE<-15
 LE[0] = 70.7141, RE[0] = 28.8422
 
+**BCD Command:**
+/Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector  --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND624_64527116/N4BFC/mapflow/_N4BFC0/ND624_64527116_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
+
 ### Dataset 5:
 
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND653_60137217/LandmarkInitialize/BCD/EMSP.nrrd
@@ -76,6 +79,9 @@ Line: 1475
 Description: itk::ERROR: Eyes are out of range in MSP aligned space.
 Normally in left-right direction, 15<LE< 45 and -45<RE<-15
 LE[0] = -49.6782, RE[0] = -84.1718
+
+**BCD Command:**
+/Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector  --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND653_60137217/N4BFC/mapflow/_N4BFC0/ND653_60137217_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
 ### Dataset 6:
 
@@ -103,6 +109,9 @@ Line: 1475
 Description: itk::ERROR: Eyes are out of range in MSP aligned space.
 Normally in left-right direction, 15<LE< 45 and -45<RE<-15
 LE[0] = 72.6839, RE[0] = 22.8478
+
+**BCD Command:**
+/Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector  --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND522_63795816/N4BFC/mapflow/_N4BFC0/ND522_63795816_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
 ### Dataset 8:
 
