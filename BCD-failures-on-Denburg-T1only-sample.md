@@ -11,6 +11,7 @@ These scans do not complete BCD but error out before creation of EMSP.nrrd and E
 
 **Dataset1:**
 /nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND232_63033016/LandmarkInitialize/BCD
+
 _Error_
 itk::ExceptionObject (0xc9444d0)
 Location: "unknown" 
@@ -18,6 +19,7 @@ File: /Shared/sinapse/sharedopt/20170302/RHEL7/NEP-11/BRAINSTools/BRAINSConstell
 Line: 793
 Description: itk::ERROR: Too large MSP estimation error! reflective correlation metric is: -0.386401
 Estimation of landmarks will not be reliable.
+
 _BCD Command:_
 /Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector --LLSModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/denburg_MR/REST/BAWEXPERIMENT_20170713/20170302_DENBURGREST_base_CACHE/singleSession_ND232_63033016/N4BFC/mapflow/_N4BFC0/ND232_63033016_T1_fixed_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
