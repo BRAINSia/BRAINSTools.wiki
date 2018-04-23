@@ -14,6 +14,9 @@ LE[0] = -0.380592, RE[0] = -35.6022
 # BCD Command:
 /Shared/pinc/sharedopt/20170302/RHEL7/NEP-11/bin/BRAINSConstellationDetector  --LLSModel /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/Atlas/20141004_BCD/LLSModel_50Lmks.h5 --acLowerBound 80.000000 --atlasLandmarkWeights /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/Atlas/20141004_BCD/template_weights_50Lmks.wts --atlasLandmarks /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/Atlas/20141004_BCD/template_landmarks_50Lmks.fcsv --houghEyeDetectorMode 1 --inputTemplateModel /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/Atlas/20141004_BCD/T1_50Lmks.mdl --inputVolume /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/singleSession_030_030-1/N4BFC/mapflow/_N4BFC0/030_T1_clipped_N4_BFC.nii.gz --interpolationMode Linear --outputLandmarksInACPCAlignedSpace BCD_ACPC_Landmarks.fcsv --outputLandmarksInInputSpace BCD_Original.fcsv --outputResampledVolume BCD_ACPC.nii.gz --outputTransform BCD_Original2ACPC_transform.h5 --writeBranded2DImage BCD_Branded2DQCimage.png
 
+
+***
+
 ## BRAINSABC Failure regarding Infinite loop detected for auto-correction  FIXED by changing voxel dimensions to 1x1x1
 
 # Dataset 2:
