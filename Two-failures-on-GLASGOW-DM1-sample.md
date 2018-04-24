@@ -1,6 +1,6 @@
-I am getting two failures on a sample of T1/T2 datasets from Glasgow Scotland.  One is the familiar BCD failure where the resulting EMSP.nrrd is just really bad.  This is same failure we were getting for Denburg sample examples 4-8 (BCD runs and outputs EMSP.nrrd and EMSP.fcsv files but outputs just very poor (not standard eye center issues):)  The second failure is a new one that happens in BRAINSABC that I have not seen before.  Both are documented below
+I am getting two failures on a sample of T1/T2 datasets from Glasgow Scotland.  One is the familiar BCD failure where the resulting EMSP.nrrd is just really bad.  This is same failure we were getting for Denburg sample examples 4-8 (BCD runs and outputs EMSP.nrrd and EMSP.fcsv files but outputs just very poor (not standard eye center issues):)  The second failure is a new one that happens in BRAINSABC that I have not seen before.  Both are documented below.  **NOTE Fixed both of these cases successfully**
 
-## BCD runs and outputs EMSP.nrrd and EMSP.fcsv files but outputs just very poor (not standard eye center issues):
+## BCD runs and outputs EMSP.nrrd and EMSP.fcsv files but outputs just very poor (not standard eye center issues): _**FIXED this by cropping out anything far outside the brain.  Had some ringing and white noise far outside the brain that was causing failure**_
 # Dataset1: 
 /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/singleSession_030_030-1/LandmarkInitialize/BCD/EMSP.nrrd
 # Error:
@@ -17,7 +17,7 @@ LE[0] = -0.380592, RE[0] = -35.6022
 
 ***
 
-## BRAINSABC Failure regarding Infinite loop detected for auto-correction  FIXED by changing voxel dimensions to 1x1x1
+## BRAINSABC Failure regarding Infinite loop detected for auto-correction _** FIXED by changing voxel dimensions to 1x1x1**_
 
 # Dataset 2:
 /Shared/nopoulos/structural/glasgow_MR/BAWEXPERIMENT_20180323/20180323_GLASGOW_base_CACHE/singleSession_052_052-1/TissueClassify/BABC
