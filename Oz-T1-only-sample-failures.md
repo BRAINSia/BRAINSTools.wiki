@@ -73,7 +73,22 @@ Description: itk::ERROR: EMSP aligned image and zero eye centers landmarks are w
       Capacity: 16777216
 IN DIR: ./
 
-## Description by Ali that does not help since "
+## Description by Ali
+Does not help since newer slicer doesn't save out *fscv files and what does "Changed EMSP.fcsv to have proper format" mean? 
 
-Four datsets:
+https://apps.icts.uiowa.edu/jira/browse/PREDICTIMG-3811
+
+Case # 3:
+
+For those cases that BCD could estimate a good MSP image:
+A- I Loaded EMSP.nrrd, EMSP.fcsv files by Slicer and define eyes.
+**B- Changed EMSP.fcsv to have proper format.**
+C- Renamed the EMSP.nrrd to "${SUBJECT}_maneyes_denoised.nrrd".
+D- Created the following file adjacent to the nrrd file to indicates that denoising should be skipped:
+touch ${SUBJECT}_maneyes_denoised.nrrd_noDenoise
+
+## Four datsets:
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S104_S104-v1/LandmarkInitialize/BCD
+/Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S105_S105-v1/LandmarkInitialize/BCD
+/Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S106_S106-v1/LandmarkInitialize/BCD
+/Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S101_S101-v1/LandmarkInitialize/BCD
