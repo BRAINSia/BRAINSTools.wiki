@@ -92,6 +92,8 @@ touch ${SUBJECT}_maneyes_denoised.nrrd_noDenoise
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S105_S105-v1/LandmarkInitialize/BCD
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S106_S106-v1/LandmarkInitialize/BCD
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S101_S101-v1/LandmarkInitialize/BCD
+/Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_C004_C004-v1/LandmarkInitialize/BCD
+/Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_C002_C002-v1/LandmarkInitialize/BCD
 
 ## NOTE One T1/T2 dataset needs same fix 
 I did the usual fixes of ensuring input dataset was 1x1x1 and cropping out anything in the background and neck to no avail.
