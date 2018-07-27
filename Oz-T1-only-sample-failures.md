@@ -87,7 +87,7 @@ C- Renamed the EMSP.nrrd to "${SUBJECT}_maneyes_denoised.nrrd".
 D- Created the following file adjacent to the nrrd file to indicates that denoising should be skipped:
 touch ${SUBJECT}_maneyes_denoised.nrrd_noDenoise
 
-## Four datsets:
+## Six datasets:
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S104_S104-v1/LandmarkInitialize/BCD
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S105_S105-v1/LandmarkInitialize/BCD
 /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S106_S106-v1/LandmarkInitialize/BCD
