@@ -21,4 +21,8 @@ cp /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CAC
 ##4  Creat a _noDenoise file to indicate that previous steps need to be skipped.
 touch S104_S104-v1_T1_EYES_FIXED.nrrd_noDenoise
 
+##5 Update .csv file to reflect new inputs
+ie "OZ","S106","S106-v1","{'T1-30':['/Shared/nopoulos/structural/oz_MR/S106/S106-v1/MANUAL_FIX/S106_S106-v1_T1_EYES_FIXED.nrrd']}"
+
+
 
