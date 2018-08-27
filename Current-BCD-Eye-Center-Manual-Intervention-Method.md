@@ -22,12 +22,3 @@ cp /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CAC
 touch S104_S104-v1_T1_EYES_FIXED.nrrd_noDenoise
 
 
-NOTE: BCD fails after this correction method with following error:
-So BCD failed with following error:
-cat /Shared/nopoulos/structural/oz_MR/BAWEXPERIMENT_20180329/20180329_OZ_base_CACHE/singleSession_S104_S104-v1/LandmarkInitialize/BCD/BCD_FAILED.txt
-
-itk::ExceptionObject (0x49c2970)
-Location: "unknown" 
-File: /Shared/pinc/sharedopt/20170302/RHEL7/NEP-intel/BRAINSTools/BRAINSConstellationDetector/src/landmarksConstellationDetector.cxx
-Line: 488
-Description: itk::ERROR: Zero norm for bounding area.
