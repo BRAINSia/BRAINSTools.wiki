@@ -1,6 +1,6 @@
 So this fixed worked on all the failed datasets except the following which fails in the BABC step as described below:
 
-**FIXED BY FIXING IMAGES PHYSICAL SPACES **
+# **FIXED BY FIXING IMAGES PHYSICAL SPACES **
 
 On wiki:
 
